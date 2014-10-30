@@ -30,15 +30,14 @@ public class WebAppInterface {
     }
 }
 ```
-
-You can bind this class to the JavaScript that runs in your WebView with addJavascriptInterface() and name the interface Android. For example:
+利用addJavascriptInterface()，并将java的实现命名为'Android',这时上面的代码即可运行在WebView中。
+>For example:
 ```
 WebView webView = (WebView) findViewById(R.id.webview);
 webView.addJavascriptInterface(new WebAppInterface(this), "Android");
 ```
-
-This creates an interface called Android for JavaScript running in the WebView. At this point, your web application has access to the WebAppInterface class. For example, here's some HTML and JavaScript that creates a toast message using the new interface when the user clicks a button:
-```
+JavaScript如何运行Java代码？
+以下是一段可以调用WebAppInterface类的js例子：
 <input type="button" value="Say hello" onClick="showAndroidToast('Hello Android!')" />
 
 <script type="text/javascript">
