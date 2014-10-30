@@ -38,6 +38,7 @@ webView.addJavascriptInterface(new WebAppInterface(this), "Android");
 ```
 JavaScript如何运行Java代码？
 以下是一段可以调用WebAppInterface类的js例子：
+```
 <input type="button" value="Say hello" onClick="showAndroidToast('Hello Android!')" />
 
 <script type="text/javascript">
