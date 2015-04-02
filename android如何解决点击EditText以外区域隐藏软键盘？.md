@@ -3,6 +3,10 @@
 ## 前言：
 * 先讲一个需求：在Activity中有个输入框(EditText)，在EditText获取Focus弹出软键盘后，点击输入框以外的其他区域，收起软键盘。
 
+如图：常见的点击EditText以外区域收起软键盘
+
+[[images/device-2015-04-02-211416-480x853.png]]
+
 这个问题大多Android开发者应该都会遇到，通常较为简单的解决办法是选择Activity中非EditText的一个较大的View，向该View注册OnTouchListener，然后在onTouch方法中处理隐藏软键盘。
 > 或者覆写Activity的`onTouchEvent(MotionEvent event)`，然后在其中处理隐藏键盘。
 
